@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Schedule Slide</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#020617;
+    font-family:Segoe UI, sans-serif;
+}
+
+.slide{
+    width:1100px;
+    height:600px;
+    background:linear-gradient(135deg,#050b2e,#071d4f,#040b2a);
+    border-radius:20px;
+    padding:40px;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 30px 60px rgba(0,0,0,0.7);
+}
+
+
+.slide::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+      radial-gradient(circle at 12% 18%, #00d9ff55 2px, transparent 3px),
+      radial-gradient(circle at 30% 42%, #00d9ff55 2px, transparent 3px),
+      radial-gradient(circle at 80% 25%, #00d9ff55 2px, transparent 3px),
+      radial-gradient(circle at 65% 70%, #00d9ff55 2px, transparent 3px),
+      linear-gradient(90deg, rgba(0,255,255,.15) 1px, transparent 1px),
+      linear-gradient(rgba(0,255,255,.15) 1px, transparent 1px);
+    background-size:120px 120px;
+    opacity:.25;
+}
+
+
+.title{
+    background:#7f86a3;
+    width:380px;
+    margin:0 auto 35px;
+    padding:14px;
+    text-align:center;
+    font-size:36px;
+    font-weight:900;
+    color:#fff;
+    border-radius:50px;
+    text-shadow:2px 2px 4px #000;
+    position:relative;
+    z-index:2;
+}
+
+
+.content{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    position:relative;
+    z-index:2;
+}
+
+.box{
+    width:48%;
+    background:linear-gradient(180deg,#c7cada,#a8aec7);
+    border-radius:20px;
+    padding:32px;
+    box-shadow:
+        0 10px 18px rgba(0,0,0,0.35),
+        inset 0 0 8px rgba(255,255,255,.4);
+}
+
+.box h2{
+    margin-top:0;
+    font-size:28px;
+    font-weight:900;
+}
+
+.box p{
+    font-size:20px;
+    line-height:1.7;
+}
+</style>
+</head>
+
+<body>
+
+<div class="slide">
+
+    <div class="title">SCHEDULE</div>
+
+    <div class="content">
+        <div class="box">
+            <h2>PRELIMINARY ROUND:</h2>
+            <p>
+                Candidates can attempt CIT only once in any of the two available slots:<br><br>
+                <b>Slot 1:</b> January 5, 2026 (9:00 PM - 9:45 PM)<br><br>
+                <b>Slot 2:</b> January 6, 2026 (9:00 PM - 9:45 PM)
+            </p>
+        </div>
+
+        <div class="box">
+            <h2>FINAL ROUND:</h2>
+            <p>
+                Selected candidates need to submit a pitching video along with a PowerPoint </p>
+            <p>    
+                presentation based on the problem statements provided through mail.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
